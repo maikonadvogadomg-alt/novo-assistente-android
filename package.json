@@ -7,7 +7,7 @@
     "build": "cd android && ./gradlew assembleDebug"
   },
   "dependencies": {
-    "@capacitor/android": "6.1.2",
+    "@capacitor/android": "6.2.2",
     "@capacitor/core": "6.1.2",
     "@capacitor/preferences": "6.0.3",
     "@capacitor-community/sqlite": "6.0.2"
